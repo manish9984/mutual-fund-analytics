@@ -1,1 +1,1 @@
-# mutual-fund-analytics
+Day 1: Data ingestion complete
